@@ -25,7 +25,7 @@ export default function App() {
           Encontre projetos sociais perto de você e transforme vidas!
         </Text>
 
-        {/* Botão de Ação Principal */}
+        
         <TouchableOpacity 
           style={styles.button} 
           onPress={handleExplore}
@@ -34,7 +34,7 @@ export default function App() {
           <Text style={styles.buttonText}>Explorar Projetos Próximos</Text>
         </TouchableOpacity>
 
-        {/* Link para Doação Rápida */}
+        
         <TouchableOpacity style={{ marginTop: 20 }}>
           <Text style={{ color: "#fff", textDecorationLine: "underline" }}>
             Quero fazer uma doação rápida
@@ -48,7 +48,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#802cce", // Mantendo sua cor base
+    backgroundColor: "#802cce", 
   },
   content: {
     flex: 1,
@@ -66,7 +66,7 @@ const styles = StyleSheet.create({
   logo: {
     width: 200,
     height: 200,
-    borderRadius: 100, // Deixa a imagem redonda
+    borderRadius: 100, 
     borderWidth: 3,
     borderColor: "#fff",
     marginTop: 20,
@@ -84,8 +84,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 30,
     borderRadius: 30,
     marginTop: 40,
-    elevation: 5, // Sombra no Android
-    shadowColor: "#000", // Sombra no iOS
+    elevation: 5, 
+    shadowColor: "#000", 
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.25,
     shadowRadius: 3.84,
